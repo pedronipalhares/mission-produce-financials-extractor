@@ -1,0 +1,28 @@
+{
+  "name": "Mission Produce financials",
+  "hosts": [
+    "data.sec.gov",
+    "investors.missionproduce.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "mission_produce_financials",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "MISSION_PRODUCE_FINANCIALS.csv",
+          "MISSION_PRODUCE_FINANCIALS_STATUS.csv",
+          "MISSION_PRODUCE_KPIS.csv",
+          "MISSION_PRODUCE_KPIS_STATUS.csv",
+          "MISSION_PRODUCE_KPI_VINTAGES.csv",
+          "MISSION_PRODUCE_KPI_VINTAGES_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
